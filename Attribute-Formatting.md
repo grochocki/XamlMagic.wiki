@@ -24,6 +24,8 @@ Defines the maximum number of attributes an element can have on each line after 
 
 *Default Value: 1*
 
+![Max Attributes Per Line Example](http://i.imgur.com/WRD1dEJ.png)
+
 ####Newline Exemption Elements####
 Defines a list of elements whose attributes should not be broken across lines.
 
