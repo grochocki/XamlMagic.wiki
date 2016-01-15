@@ -1,3 +1,5 @@
+*Note: This is part of a feature currently in development*
+
 Default Configuration:
 ```json
 {
