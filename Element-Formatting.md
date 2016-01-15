@@ -1,5 +1,7 @@
-* Enable attribute reordering - Defines whether attributes should be reordered. If false, attributes will not be reordered in any way.\r\n\r\nDefault Value: true
+* Put closing brackets on new line - Defines whether to put closing brackets on a new line.\r\n\r\nDefault Value: false
 
-* Attribute Ordering Rule Groups - Defines attribute ordering rule groups. Each string element is one group. Use ',' as a delimiter between attributes. 'DOS' wildcards are allowed. XamlMagic will order attributes in groups from top to bottom, and within groups left to right.
+* Remove end tag of empty elements - Defines whether to remove the end tag of an empty element.\r\n\r\nDefault Value: true
 
-* Order attributes by name - Defines whether attributes should be ordered by name if not determined by a rule.\r\n\r\nDefault Value: true
+* Space before closing brackets in self-closing elements - Defines whether there should be a space before the slash in closing brackets for self-closing elements.\r\n\r\nDefault Value: true
+
+* Root element line breaks between attributes - Defines whether attributes of the document root element are broken into multiple lines.\r\n\r\nDefault Value: Default (use same rules as other elements)
