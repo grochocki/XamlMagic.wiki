@@ -1,7 +1,7 @@
-* Put closing brackets on new line - Defines whether to put closing brackets on a new line.\r\n\r\nDefault Value: false
+* Reorder visual state manager - Defines whether to reorder the visual state manager. When set to first or last, the visual state manager will be moved to the first or last child element in its parent, respectively, otherwise it will not be moved.\r\n\r\nDefault Value: Last
 
-* Remove end tag of empty elements - Defines whether to remove the end tag of an empty element.\r\n\r\nDefault Value: true
+* Reorder grid panel children by row/column - Defines whether to reorder the children of a Grid by row/column. When true, children will be reordered in an ascending fashion by looking first at Grid.Row, then by Grid.Column.\r\n\r\nDefault Value: false
 
-* Space before closing brackets in self-closing elements - Defines whether there should be a space before the slash in closing brackets for self-closing elements.\r\n\r\nDefault Value: true
+* Reorder canvas panel children by left/top/right/bottom - Defines whether to reorder the children of a Canvas by left/top/right/bottom. When true, children will be reordered in an ascending fashion by first at Canvas.Left, then by Canvas.Top, Canvas.Right, and finally, Canvas.Bottom.\r\n\r\nDefault Value: false
 
-* Root element line breaks between attributes - Defines whether attributes of the document root element are broken into multiple lines.\r\n\r\nDefault Value: Default (use same rules as other elements)
+* Reorder setters by - Defines whether to reorder 'Setter' elements in style/trigger elements. When this is set, children will be reordered in an ascending fashion by looking at their Property and/or TargetName properties.\r\n\r\nDefault Value: None
