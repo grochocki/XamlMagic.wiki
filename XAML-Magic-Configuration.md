@@ -1,3 +1,5 @@
+*Note: These are part of a feature currently in development*
+
 ####Reset to Default####
 When set to true, all XAML Magic settings will be reset to their defaults.
 
