@@ -1,4 +1,4 @@
-**Version 1.2 (TBD)**  
+**Version 1.2 pre-release (TBD)**  
 \- Added ability to specify external JSON configuration  
 \- Added option to reset settings to their default values  
 \- Added command line integration for scripting  
