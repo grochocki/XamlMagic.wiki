@@ -3,10 +3,14 @@ Defines the maximum number of attributes allowed on a single line. If the number
 
 *Default Value: 2*
 
-####Position first attribute on same line as start tag####
+![Attribute Tolerance Example](http://i.imgur.com/KfdreyM.png)
+
+####Keep First Attribute On Same Line####
 Defines whether the first line of attribute(s) should appear on the same line as the element's start tag.
 
 *Default Value: false*
+
+![Keep First Attribute On Same Line Example](http://i.imgur.com/pycblf6.png)
 
 ####Max attribute characters per line####
 Defines the maximum character length (not including indentation characters) of attributes an element can have on each line after the start tag. A value of less than 1 means no limit.
