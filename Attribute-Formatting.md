@@ -3,7 +3,7 @@ Defines the maximum number of attributes allowed on a single line. If the number
 
 *Default Value: 2*
 
-![Attribute Tolerance Example](http://i.imgur.com/KfdreyM.png)
+![Attribute Tolerance Example](http://i.imgur.com/zRYEVEV.png)
 
 ####Keep First Attribute On Same Line####
 Defines whether the first line of attribute(s) should appear on the same line as the element's start tag.
