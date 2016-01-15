@@ -13,14 +13,14 @@ Defines whether the first line of attribute(s) should appear on the same line as
 ![Keep First Attribute On Same Line Example](http://i.imgur.com/pycblf6.png)
 
 ####Max Attribute Characters Per Line####
-Defines the maximum character length of attributes an element can have on each line after the start tag (not including indentation characters). A value of less than 1 means no limit. *Note: This setting only takes effect if Max Attributes Per Line is greater than 1 and Attribute Tolerance is greater than 2.*
+Defines the maximum character length of attributes an element can have on each line after the start tag (not including indentation characters). A value of less than 1 means no limit. *Note: This setting only takes effect if [Max Attributes Per Line](#max-attributes-per-line) is greater than 1 and [Attribute Tolerance](#attribute-tolerance) is greater than 2.*
 
 *Default Value: 0*
 
 ![Max Attribute Characters Per Line Example](http://i.imgur.com/nRIbRCV.png)
 
 ####Max Attributes Per Line####
-Defines the maximum number of attributes an element can have on each line after the start tag if the number of attributes exceeds the attribute tolerance. A value of less than 1 means no limit.
+Defines the maximum number of attributes an element can have on each line after the start tag if the number of attributes exceeds the [Attribute Tolerance](#attribute-tolerance). A value of less than 1 means no limit.
 
 *Default Value: 1*
 
