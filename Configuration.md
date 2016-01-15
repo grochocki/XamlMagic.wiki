@@ -1,0 +1,1 @@
+![XAML Magic Options](http://imgur.com/fwexanu.png)
