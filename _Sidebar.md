@@ -2,5 +2,5 @@
 * [[Plugin|Plugin]]
  * [[Getting Started|Getting Started]]
  * [[Features|Features]]
- * [[Change Log|Change Log]]
 * [[Command Line Utility|Command Line Utility]]
+* [[Change Log|Change Log]]
