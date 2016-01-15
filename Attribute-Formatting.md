@@ -38,4 +38,4 @@ Defines whether attributes belonging to different rule groups should be put on s
 
 *Default Value: false*
 
-![Separate By Groups Example](http://i.imgur.com/niwkAgj.png)
+![Separate By Groups Example](http://i.imgur.com/NokaBQ2.png)
