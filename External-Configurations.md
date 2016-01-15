@@ -1,3 +1,4 @@
+Default Configuration:
 ```json
 {
     "AttributesTolerance": 2,
