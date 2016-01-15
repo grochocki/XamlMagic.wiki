@@ -31,6 +31,8 @@ Defines a list of elements whose attributes should not be broken across lines.
 
 *Default Value: RadialGradientBrush, GradientStop, LinearGradientBrush, ScaleTransfom, SkewTransform, RotateTransform, TranslateTransform, Trigger, Setter*
 
+![Newline Exemption Elements](http://i.imgur.com/zAxuabQ.png)
+
 ####Put rule groups on separate lines####
 Defines whether attributes belonging to different rule groups should be put on separate lines, while, if possible, keeping identical groups on the same line.
 
