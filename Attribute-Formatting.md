@@ -1,11 +1,29 @@
-* Attribute Tolerance - Defines the maximum number of attributes allowed on a single line. If the number of attributes exceeds this value, XAML Magic will break the attributes up across multiple lines. A value of less than 1 means always break up the attributes. Default Value: 2
+####Attribute Tolerance####
+Defines the maximum number of attributes allowed on a single line. If the number of attributes exceeds this value, XAML Magic will break the attributes up across multiple lines. A value of less than 1 means always break up the attributes. 
 
-* Position first attribute on same line as start tag - Defines whether the first line of attribute(s) should appear on the same line as the element's start tag.\r\n\r\nDefault Value: false
+*Default Value: 2*
 
-* Max attribute characters per line - Defines the maximum character length (not including indentation characters) of attributes an element can have on each line after the start tag. A value of less than 1 means no limit.\r\n\r\nDefault Value: 0
+####Position first attribute on same line as start tag####
+Defines whether the first line of attribute(s) should appear on the same line as the element's start tag.
 
-* Max attributes per line - Defines the maximum number of attributes an element can have on each line after the start tag if the number of attributes exceeds the attribute tolerance. A value of less than 1 means no limit.\r\n\r\nDefault Value: 1
+*Default Value: false*
 
-* Elements with no line breaks between attributes - Defines a list of elements whose attributes should not be broken across lines.\r\n\r\nDefault Value: RadialGradientBrush, GradientStop, LinearGradientBrush, ScaleTransfom, SkewTransform, RotateTransform, TranslateTransform, Trigger, Setter
+####Max attribute characters per line####
+Defines the maximum character length (not including indentation characters) of attributes an element can have on each line after the start tag. A value of less than 1 means no limit.
 
-* Put rule groups on separate lines - Defines whether attributes belonging to different rule groups should be put on separate lines, while, if possible, keeping identical groups on the same line.\r\n\r\nDefault Value: false
+*Default Value: 0*
+
+####Max attributes per line####
+Defines the maximum number of attributes an element can have on each line after the start tag if the number of attributes exceeds the attribute tolerance. A value of less than 1 means no limit.
+
+*Default Value: 1*
+
+####Elements with no line breaks between attributes####
+Defines a list of elements whose attributes should not be broken across lines.
+
+*Default Value: RadialGradientBrush, GradientStop, LinearGradientBrush, ScaleTransfom, SkewTransform, RotateTransform, TranslateTransform, Trigger, Setter*
+
+####Put rule groups on separate lines####
+Defines whether attributes belonging to different rule groups should be put on separate lines, while, if possible, keeping identical groups on the same line.
+
+*Default Value: false*
