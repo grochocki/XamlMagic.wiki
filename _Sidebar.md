@@ -2,4 +2,4 @@
  * [[Getting Started|Getting Started]]
  * [[Features|Features]]
  * [[Change Log|Change Log]]
-* [[xmagic.exe|xmagic.exe]]
+* [[Command Line Utility|Command Line Utility]]
