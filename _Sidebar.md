@@ -1,7 +1,5 @@
 - [[Home|Home]]
 - [[Getting Started|Getting Started]]
- - [[Plugin|Plugin]]
- - [[Command Line Utility|Command Line Utility]]
 - [[Configuration|Configuration]]
  - [[Attribute Formatting|Attribute Formatting]]
  - [[Attribute Reordering|Attribute Reordering]]
