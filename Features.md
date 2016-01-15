@@ -1,5 +1,3 @@
-Features
-==========
 * Format XAML markup with the push of a button.
 
 <img src="http://i.imgur.com/4gHtXTX.png" alt="Context Menu" />
