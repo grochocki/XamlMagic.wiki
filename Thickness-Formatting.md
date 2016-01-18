@@ -1,7 +1,5 @@
 ####Thickness style####
-Defines how thickness attributes (i.e., margin, padding, etc.) should be formatted.
-
-Options: None, Space, Comma
+Defines how thickness attributes (i.e., margin, padding, etc.) should be formatted. Options: None, Space, Comma.
 
 *Default Value: Comma*
 
