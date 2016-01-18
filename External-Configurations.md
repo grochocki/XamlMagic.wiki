@@ -7,8 +7,8 @@ Default Configuration:
     "KeepFirstAttributeOnSameLine": false,
     "MaxAttributeCharatersPerLine": 0,
     "MaxAttributesPerLine": 1,
-    "NoNewLineElements": "RadialGradientBrush, GradientStop, LinearGradientBrush, ScaleTransfom, SkewTransform, RotateTransform, TranslateTransform, Trigger, Condition, Setter",
-    "PutAttributeOrderRuleGroupsOnSeparateLines": false,
+    "NewlineExemptionElements": "RadialGradientBrush, GradientStop, LinearGradientBrush, ScaleTransfom, SkewTransform, RotateTransform, TranslateTransform, Trigger, Condition, Setter",
+    "SeparateByGroups": false,
     "EnableAttributeReordering": true,
     "AttributeOrderingRuleGroups": [
         "x:Class",
@@ -38,6 +38,6 @@ Default Configuration:
     "ThicknessStyle": 2,
     "ThicknessAttributes": "Margin, Padding, BorderThickness, ThumbnailClipMargin",
     "BeautifyOnSave": false,
-    "CommentSpaces": 2
+    "CommentPadding": 2
 }
 ```
