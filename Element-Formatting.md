@@ -20,6 +20,6 @@ Defines whether there should be a space before the slash in ending brackets for 
 ![Space Before Ending Slash in Self-Closing Elements Example](http://i.imgur.com/fm1sCUA.png)
 
 ####Root element line breaks between attributes####
-Defines whether attributes of the document root element are broken into multiple lines.
+Defines whether attributes of the document root element are broken into multiple lines. Options: Default, Always, Never.
 
 *Default Value: Default (use same rules as other elements)*
