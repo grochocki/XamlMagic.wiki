@@ -1,4 +1,4 @@
-*Note: This is part of a feature currently in development*
+A valid XAML Magic configuration is a JSON file with one or more configuration options specified. Below is a complete external configuration that contains the default values.
 
 Default Configuration:
 ```json
