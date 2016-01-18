@@ -9,5 +9,5 @@
  - [[Miscellaneous|Miscellaneous]]
  - [[Thickness Formatting|Thickness Formatting]]
  - [[XAML Magic Configuration|XAML Magic Configuration]]
- - [[External Configurations|External Configurations]]
+- [[External Configurations|External Configurations]]
 - [[Change Log|Change Log]]
