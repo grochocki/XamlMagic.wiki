@@ -36,7 +36,9 @@ Defines attribute ordering rule groups. Each string element is one group. Use ',
 "mc:Ignorable, d:IsDataSource, d:LayoutOverrides, d:IsStaticText"
 ```
 
-####Order attributes by name####
+####Order Attributes by Name####
 Defines whether attributes should be ordered by name if not determined by a rule.
 
 *Default Value: true*
+
+![Order Attributes by Name Example](http://i.imgur.com/d3z5sQW.png)
