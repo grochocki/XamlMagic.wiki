@@ -35,9 +35,9 @@ Default Configuration:
     "ReorderSetters": 0,
     "FormatMarkupExtension": true,
     "NoNewLineMarkupExtensions": "x:Bind, Binding",
-    "ThicknessStyle": 2,
+    "ThicknessSeparator": 2,
     "ThicknessAttributes": "Margin, Padding, BorderThickness, ThumbnailClipMargin",
-    "BeautifyOnSave": false,
+    "FormatOnSave": false,
     "CommentPadding": 2
 }
 ```
