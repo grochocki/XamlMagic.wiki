@@ -1,1 +1,1 @@
-xmagic.exe
+The power of XAML Magic is also wrapped in a small executable that can be integrated into build scripts, git commit templates, and more. Xmagic.exe is built on top of the same styling engine that powers the Visual Studio plugin, and can be configured by specifying an external configuration.
