@@ -1,5 +1,5 @@
 ####Reorder Visual State Manager####
-Defines whether to reorder the visual state manager. When set to first or last, the visual state manager will be moved to the first or last child element in its parent, respectively, otherwise it will not be moved.
+Defines whether to reorder the visual state manager. When set to first or last, the visual state manager will be moved to the first or last child element in its parent, respectively, otherwise it will not be moved. Options: None (leave as is), First, Last.
 
 *Default Value: Last*
 
@@ -20,6 +20,6 @@ Defines whether to reorder the children of a Canvas by left/top/right/bottom. Wh
 ![Reorder Canvas Panel Children Example](http://i.imgur.com/iR90Rsx.png)
 
 ####Reorder Setters####
-Defines whether to reorder 'Setter' elements in style/trigger elements. When this is set, children will be reordered in an ascending fashion by looking at their Property and/or TargetName properties.
+Defines whether to reorder 'Setter' elements in style/trigger elements. When this is set, children will be reordered in an ascending fashion by looking at their Property and/or TargetName properties. Options: None (leave as is), Property, TargetName, TargetNameThenProperty.
 
 *Default Value: None*
