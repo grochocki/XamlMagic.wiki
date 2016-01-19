@@ -10,5 +10,5 @@
  - [[Thickness Formatting|Thickness Formatting]]
  - [[XAML Magic Configuration|XAML Magic Configuration]]
 - [[External Configurations|External Configurations]]
-- [[Scripting Integration|Scripting Integration]]
+- [[Script Integration|Script Integration]]
 - [[Change Log|Change Log]]
