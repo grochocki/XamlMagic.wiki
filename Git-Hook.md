@@ -4,6 +4,7 @@ You can bypass execution of this hook with `git commit --no-verify`.
 
 ```sh
 #!/bin/sh
+# XAML Magic - xmagic.exe pre-commit Git Hook
 # XAML Magic Documentation: https://github.com/grochocki/XamlMagic/wiki
 
 # Define path to xmagic.exe
