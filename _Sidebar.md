@@ -11,4 +11,5 @@
  - [[XAML Magic Configuration|XAML Magic Configuration]]
 - [[External Configurations|External Configurations]]
 - [[Script Integration|Script Integration]]
+ - [[Git Pre-Commit Hook|Git Pre-Commit Hook]]
 - [[Change Log|Change Log]]
