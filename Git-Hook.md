@@ -1,4 +1,4 @@
-[Git Hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks) allow you to execute scripts when certain actions occur. The `pre-commit` hook is run first, before you even type in a commit message. The `pre-commit` hook below will format all XAML files in a commit.
+[Git Hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks) allow you to execute scripts when certain actions occur. The `pre-commit` hook is run first, before you even type in a commit message. The `pre-commit` hook below will format all XAML files in a commit. It can be configured with an external XAML Magic configuration and a backup location for original XAML files before formatting.
 
 You can bypass execution of this hook with `git commit --no-verify`.
 
