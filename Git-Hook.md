@@ -4,6 +4,7 @@ You can bypass execution of this hook with `git commit --no-verify`.
 
 ```sh
 #!/bin/sh
+# XAML Magic Documentation: https://github.com/grochocki/XamlMagic/wiki
 
 # Define path to xmagic.exe
 XMAGIC_PATH=
@@ -11,22 +12,44 @@ XMAGIC_PATH=
 # Define path to XAML Magic configuration
 XMAGIC_CONFIG=
 
+# Define path to copy original XAML files as backup
+BACKUP_PATH=~/Documents/XamlMagic/Backup
+
 echo "Running XAML Magic on committed XAML files"
 git diff --cached --name-only --diff-filter=ACM  | grep -e '\.xaml$' | \
 # Wrap in brackets to preserve variable through loop
 {
+    # Setup XAML file backup
+    if [ -n "$BACKUP_PATH" ]; then
+        echo "Backing up XAML files to: $BACKUP_PATH"
+        BACKUP_PATH="$BACKUP_PATH/$(date +"%Y-%m-%d_%H-%M-%S")/"
+    fi
+
+    files=""
     # Build list of files to pass to xmagic.exe
-    files="";
     while read FILE; do
         if [ "$files" == "" ]; then
             files="$FILE";
+            mkdir -p $BACKUP_PATH
         else
             files="$files,$FILE";
         fi
+
+        if [ -n "$BACKUP_PATH" ]; then
+            cp -r --parents $FILE $BACKUP_PATH
+        fi
     done
 
-    # Format XAML files
-    $XMAGIC_PATH -f "$files" -c $XMAGIC_CONFIG
+    if [ "$files" != "" ]; then
+        # Check if external configuration is specified
+        [ -z "$XMAGIC_CONFIG" ] && configParam="" || configParam=$XMAGIC_CONFIG
+
+        # Format XAML files
+        $XMAGIC_PATH -f "$files" $configParam
+    else
+        echo "No XAML files detected in commit"
+    fi
+
     exit 0
 }
 ```
