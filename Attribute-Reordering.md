@@ -11,7 +11,7 @@ Defines attribute ordering rule groups. Each string element is one group. Use ',
 *Default Value:*
 ```html
 // Class definition group
-"x:Class",
+"x:Class*",
 // WPF Namespaces group
 "xmlns, xmlns:x",
 // Other namespace
