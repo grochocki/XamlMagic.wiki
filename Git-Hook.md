@@ -45,10 +45,11 @@ git diff --cached --name-only --diff-filter=ACM  | grep -e '\.xaml$' | \
 
     if [ "$files" != "" ]; then
         # Check if external configuration is specified
-        [ -z "$XMAGIC_CONFIG" ] && configParam="" || configParam=$XMAGIC_CONFIG
+        [ -z "$XMAGIC_CONFIG" ] && configParam="" || configParam="-c $XMAGIC_CONFIG"
 
         # Format XAML files
         $XMAGIC_PATH -f "$files" $configParam
+        git add -u
     else
         echo "No XAML files detected in commit"
     fi
