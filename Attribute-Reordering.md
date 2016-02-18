@@ -41,6 +41,8 @@ Defines a list of attributes which should always appear on the same line as the 
 
 *Default Value: None*
 
+![First Line Attributes Example](http://i.imgur.com/LrrydPs.png)
+
 ####Order Attributes by Name####
 Defines whether attributes should be ordered by name if not determined by a rule.
 
