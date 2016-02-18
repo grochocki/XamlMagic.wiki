@@ -36,6 +36,11 @@ Defines attribute ordering rule groups. Each string element is one group. Use ',
 "mc:Ignorable, d:IsDataSource, d:LayoutOverrides, d:IsStaticText"
 ```
 
+####First Line Attributes####
+Defines a list of attributes which should always appear on the same line as the element's start tag. Attribute reordering must be enabled for this setting to take effect.
+
+*Default Value: None*
+
 ####Order Attributes by Name####
 Defines whether attributes should be ordered by name if not determined by a rule.
 
