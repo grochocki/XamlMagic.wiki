@@ -1,0 +1,1 @@
+# Development efforts have migrated to [XAML Styler](https://github.com/Xavalon/XamlStyler). This documentation will no longer be updated.
